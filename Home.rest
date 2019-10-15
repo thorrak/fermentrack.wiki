@@ -1,0 +1,28 @@
+Fermentrack
+===========
+
+Fermentrack is a project designed to enable fermentation tracking & control, specifically for fermented beverages such as beer, wine, and mead. It allows for temperature tracking & control via legacy-BrewPi-compatible controllers, and allows for specific gravity tracking via Tilt hydrometers and iSpindels.
+
+Compatible Hardware
+===================
+
+BrewPi-compatible Controllers
+#############################
+
+
+ESP8266-based Controllers
+-------------------------
+
+The Fermentrack project was created by the author of the ESP8266 port of the BrewPi firmware, and supports features of this firmware that are not part of the original BrewPi project.
+
+
+Arduino-based Controllers
+-------------------------
+
+Fermentrack supports legacy BrewPi controllers that run on Arduino hardware, including controllers running the original BrewPi legacy firmware, and controllers running firmware that was released as part of the BrewPi Remix project. 
+
+
+Python-based Controllers (Fuscus)
+---------------------------------
+
+Fermentrack supports the Python implementation of the BrewPi controller firmware as implemented through the Fuscus project.
